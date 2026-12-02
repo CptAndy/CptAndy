@@ -26,15 +26,9 @@
 
   - The implementation of a SQL database to support a traffic control system. This database includes tables for managing requirements, priority, status, and tracking of various functionalities related to the system.
 
-- <b>[Backend](In Progress)</b>
+- <b>[Adventureworks BI dashboard](https://github.com/CptAndy/Adventure-Works-Report/tree/main)</b>
 
-  - Go, Postgresql 
-  - Implementing a backend acting as a system that keeps track of the following:
-      - (in progress.) authentication, clocking in/out function, and employee privileges
-      -  Inventory management
-      -  Employee registration
-      -  (in progress.) Invoice management
-      -  Many more on the way, learn in progress.
+  - Interactive Power BI dashboard built using the AdventureWorks dataset. Implements ETL workflows with Power Query (M), data cleaning and transformation, star schema data modeling, and DAX measures to analyze business KPIs, product performance, regional sales trends, and customer purchasing behavior.
 
 <h2>Connect with me</h2>
 
