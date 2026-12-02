@@ -4,7 +4,7 @@
   
 
 
-| :books: SQL| :blue_book: GoLang| :orange_book: Java|
+| :books: SQL| :blue_book: PowerBI| :orange_book: Java|
 |---|---|---|
 
 
