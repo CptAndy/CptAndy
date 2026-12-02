@@ -1,6 +1,6 @@
 
 
-<h1>Anderson Mota <br/><a>IT Graduate | Java | Go | SQL | Data-Driven Problem Solver | Always Learning & Adapting</a></h1>
+<h1>Anderson Mota <br/><a>DBA | Java | PowerBI | SQL | Data-Driven Problem Solver | Always Learning & Adapting</a></h1>
   
 
 
